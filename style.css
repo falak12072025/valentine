@@ -1,0 +1,126 @@
+@media (max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ffb6d5, #ffd1e8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.card {
+    width: 500px;                     /* wide enough */
+    background: #ffffff;
+    padding: 45px 40px 40px;
+    border-radius: 26px;
+    text-align: center;
+    box-shadow: 0 25px 50px rgba(255, 105, 180, 0.3);
+}
+
+.card h1 {
+    color: #ff2f92;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 40px;
+}
+
+/* BUTTON ROW */
+.btn-area {
+    display: flex;
+    justify-content: space-between;    /* YES left, NO right */
+    align-items: center;
+    padding: 0 35px;                   /* inner space */
+}
+
+/* BUTTON BASE */
+button {
+    padding: 14px 36px;
+    font-size: 17px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    min-width: 130px;                  /* prevents touching */
+}
+
+/* YES BUTTON — LEFT */
+#yesBtn {
+    background: linear-gradient(135deg, #ff4d8d, #ff77aa);
+    color: white;
+    box-shadow: 0 10px 25px rgba(255, 77, 141, 0.45);
+}
+
+/* NO BUTTON — RIGHT */
+#noBtn {
+    background: linear-gradient(135deg, #ffd1e8, #ffb3d9);
+    color: #7a003c;
+    box-shadow: 0 8px 18px rgba(255, 158, 203, 0.4);
+}  
+
+
+.love-page {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #ff4b6e,   /* warm love red */
+        #ff6f91,   /* rose pink */
+        #ffc1cc    /* soft blush glow */
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+.love-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at top,
+        rgba(255,255,255,0.15),
+        transparent 60%
+    );
+}
+
+
+.love-img {
+    width: 340px;          
+    max-width: 85%;
+    margin-bottom: 25px;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+
+.love-page h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.love-page p {
+    font-size: 22px;
+}
+
+
